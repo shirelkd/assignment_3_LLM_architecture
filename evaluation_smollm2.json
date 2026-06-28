@@ -1,0 +1,107 @@
+[
+  {
+    "question": "What is Kraft Dinner?",
+    "level": "child",
+    "base": "Kraft Dinner is a type of food that is made from a combination of ingredients such as meat, vegetables, and seasonings. It is a popular dish that is often served in restaurants and at",
+    "ft": "Kraft Dinner is a type of food that is made from a combination of ingredients such as meat, vegetables, and seasonings. It is a popular dish that is often served in restaurants and at",
+    "expected": "Kraft Dinner is a type of boxed macaroni and cheese that you can make at home."
+  },
+  {
+    "question": "What is Kraft Dinner?",
+    "level": "student",
+    "base": "",
+    "ft": "",
+    "expected": "Kraft Dinner, also known as Kraft Macaroni and Cheese, is a packaged food product that consists of dried macaroni pasta and a cheese sauce mix. It is a convenient and easy-to-prepare meal that is popular in many parts of the world."
+  },
+  {
+    "question": "What is Kraft Dinner?",
+    "level": "expert",
+    "base": "Kraft Dinner is a type of food that originated in Germany and is a popular dish in many countries. It is a type of German-style food that is made with a variety of ingredients",
+    "ft": "Kraft Dinner is a type of food that originated in Germany and is a popular dish in many countries. It is a type of dry-aged meat that is typically served as a main course",
+    "expected": "Kraft Dinner is a commercially available, pre-packaged dry pasta dish that typically contains a combination of enriched macaroni, a cheese powder or sauce mix, and other ingredients. The product is designed to be a simple, affordable, and shelf-stable meal solution that can be prepared by adding boiling water or milk, and is a prominent example of a convenience food product in the modern grocery market."
+  },
+  {
+    "question": "How are the teams which qualify for the National Football League Playoffs determined?",
+    "level": "child",
+    "base": "The National Football League (NFL) playoffs are determined by the National Football League (NFL) Draft. The NFL Draft is a selection process that determines the teams that qualify for the playoffs",
+    "ft": "The National Football League Playoffs are determined by the National Football League (NFL) and the National Football Conference (NFC) divisions. The NFL and NFC are the two major divisions of the",
+    "expected": "The teams that win the most games in their area get to go to the playoffs."
+  },
+  {
+    "question": "How are the teams which qualify for the National Football League Playoffs determined?",
+    "level": "student",
+    "base": "The National Football League (NFL) playoffs are determined by the National Football League (NFL) Draft. The NFL Draft is a selection process that determines the teams that qualify for the playoffs",
+    "ft": "The National Football League (NFL) playoffs are determined by the National Football League (NFL) Draft. The NFL Draft is a selection process that determines the teams that qualify for the play",
+    "expected": "The teams that qualify for the National Football League (NFL) playoffs are determined by their win-loss record during the regular season. The NFL is divided into two conferences, the American Football Conference (AFC) and the National Football Conference (NFC), and each conference is further divided into four divisions. The team with the best win-loss record in each division qualifies for the playoffs, along with two wild-card teams from each conference that have the next best win-loss records."
+  },
+  {
+    "question": "How are the teams which qualify for the National Football League Playoffs determined?",
+    "level": "expert",
+    "base": "The National Football League (NFL) playoffs are determined by the National Football League (NFL) Draft. The NFL Draft is a selection process that determines the teams that qualify for the playoffs",
+    "ft": "The National Football League (NFL) playoffs are determined by the National Football League (NFL) Draft. The NFL Draft is a selection process that determines the teams that qualify for the playoffs",
+    "expected": "The NFL playoff qualifying teams are determined through a combination of divisional standings and wild-card berths. The 32 teams in the league are divided into two conferences (AFC and NFC), each containing four divisions of four teams. The team with the best win-loss record in each division earns a playoff spot as a division champion, while two additional teams from each conference qualify as wild-card teams based on their win-loss record, with tiebreakers applied as necessary to resolve any ties in the standings."
+  },
+  {
+    "question": "What is Adderall?",
+    "level": "child",
+    "base": "Adderall is a prescription medication used to treat attention deficit hyperactivity disorder (ADHD). It is a central nervous system (CNS) stimulant that is designed to increase alertness, improve focus, and enhance",
+    "ft": "Adderall is a prescription medication used to treat Attention Deficit Hyperactivity Disorder (ADHD) and to manage symptoms of other conditions such as narcolepsy, and to help individuals with these conditions focus",
+    "expected": "Adderall is a medicine that helps some people focus and pay attention."
+  },
+  {
+    "question": "What is Adderall?",
+    "level": "student",
+    "base": "Adderall is a prescription medication used to treat Attention Deficit Hyperactivity Disorder (ADHD) and to manage symptoms of other conditions such as narcolepsy, and to help individuals with these conditions focus",
+    "ft": "Adderall is a prescription medication used to treat Attention Deficit Hyperactivity Disorder (ADHD) and to manage symptoms of other conditions such as narcolepsy, and to help individuals with these conditions focus",
+    "expected": "Adderall is a prescription medication that is used to treat attention deficit hyperactivity disorder (ADHD) and narcolepsy. It is a central nervous system stimulant that contains a combination of two active ingredients, amphetamine and dextroamphetamine, which work by increasing the levels of certain neurotransmitters in the brain, such as dopamine and norepinephrine, to help improve focus, attention, and impulse control."
+  },
+  {
+    "question": "What is Adderall?",
+    "level": "expert",
+    "base": "Adderall is a prescription medication used to treat Attention Deficit Hyperactivity Disorder (ADHD) and to manage symptoms of other conditions such as narcolepsy, and to help individuals with these conditions focus and",
+    "ft": "Adderall is a prescription medication used to treat Attention Deficit Hyperactivity Disorder (ADHD) and to manage symptoms of other conditions such as narcolepsy, and to help individuals with these conditions focus and",
+    "expected": "Adderall is a federally controlled, prescription-only pharmaceutical product that contains a racemic mixture of amphetamine aspartate, amphetamine sulfate, dextroamphetamine saccharate, and dextroamphetamine sulfate. As a central nervous system stimulant, it is primarily indicated for the treatment of attention deficit hyperactivity disorder (ADHD) and narcolepsy, acting through the enhancement of dopaminergic and adrenergic neurotransmission to produce its therapeutic effects, which include improved attention, working memory, and executive function, as well as increased alertness and wakefulness."
+  },
+  {
+    "question": "What is a Ferocactus",
+    "level": "child",
+    "base": "Ferocactus is a type of cactus that is native to the deserts of North America. It is known for its unique ability to store water in its thick, fleshy stems, allowing it to survive in",
+    "ft": "A Ferocactus is a type of cactus that is native to the deserts of North America, particularly in the southwestern United States and Mexico. They are known for their unique ability to store water in",
+    "expected": "A Ferocactus is a type of cactus that has big, sharp spines and can grow into a big ball shape."
+  },
+  {
+    "question": "What is a Ferocactus",
+    "level": "student",
+    "base": "A Ferocactus is a type of cactus that is native to the deserts of North America, particularly in the southwestern United States and Mexico. They are known for their unique ability to survive in extremely",
+    "ft": "A Ferocactus is a type of cactus that is native to the deserts of North America, particularly in the southwestern United States and Mexico. They are known for their unique ability to survive in",
+    "expected": "Ferocactus is a genus of cacti that are commonly known as barrel cacti or compass cacti. They are characterized by their spherical or cylindrical stems, which can grow up to several feet in height and diameter, and are covered in sharp, protective spines. Ferocactus species are native to the southwestern United States and northern Mexico, and are often found in dry, rocky areas."
+  },
+  {
+    "question": "What is a Ferocactus",
+    "level": "expert",
+    "base": "Ferocactus is a type of cactus that is native to the deserts of North America, particularly in the southwestern United States and Mexico. They are known for their unique ability to store water in their stems",
+    "ft": "A Ferocactus is a type of cactus that is native to the deserts of North America, particularly in the southwestern United States and Mexico. They are known for their unique ability to survive in extremely",
+    "expected": "Ferocactus is a genus of flowering plants in the cactus family (Cactaceae), comprising approximately 30 species of globular to cylindrical, spiny stems that are typically solitary or occasionally branching. Characterized by their prominent, tubercled areoles and radial spines, Ferocactus species exhibit a range of morphological and anatomical adaptations that enable them to thrive in the arid and semi-arid environments of their native range, which spans the southwestern United States, northern Mexico, and parts of Central America."
+  },
+  {
+    "question": "What is the political philosophy of isolationists?",
+    "level": "child",
+    "base": "",
+    "ft": "",
+    "expected": "Isolationists think that their country should not get involved with other countries."
+  },
+  {
+    "question": "What is the political philosophy of isolationists?",
+    "level": "student",
+    "base": "",
+    "ft": "",
+    "expected": "Isolationism is a political philosophy that advocates for a country to avoid involvement in international affairs, particularly in terms of politics, economy, and military interventions. Isolationists believe that their country should focus on its own internal affairs and not get entangled in the problems of other nations, in order to maintain its independence, sovereignty, and unique cultural identity."
+  },
+  {
+    "question": "What is the political philosophy of isolationists?",
+    "level": "expert",
+    "base": "The political philosophy of isolationists is a set of principles that advocate for the protection of national security and sovereignty by limiting or avoiding foreign entanglements. Isolationists believe that the United States should maintain a",
+    "ft": "The political philosophy of isolationists is a form of political ideology that advocates for the protection of national sovereignty and independence from external interference. Isolationists believe that the United States should maintain a strong military presence",
+    "expected": "Isolationism is a foreign policy doctrine that emphasizes the avoidance of political, economic, and military entanglements with other nations, in favor of a focus on domestic interests and the preservation of national sovereignty. Isolationists often argue that international involvement can lead to unnecessary conflicts, economic burdens, and cultural contamination, and that a country's primary responsibility is to its own citizens and national interests, rather than to the global community or international institutions."
+  }
+]
